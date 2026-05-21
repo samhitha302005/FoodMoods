@@ -7,12 +7,12 @@ The application features a modern and intuitive user interface built with React 
 ### **Demo**
 
 You can view the live demo of the frontend at:
-[FoodMood Frontend](https://foodmoods.netlify.app/)
+[FoodMood Frontend](https://relaxed-dodol-7e84da.netlify.app/)
 
 ### **API Backend**
 
 The frontend interacts with the backend API, which is hosted at:
-[FoodMood API](https://food-mood-backend-q7gb.onrender.com/api/)
+[FoodMood API](https://foodmoodsbackend.onrender.com/api)
 
 ### **Setup and Installation**
 
@@ -21,7 +21,7 @@ Follow these steps to set up the project locally:
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/sakethnarayana/Food-Mood.git
+   git clone https://github.com/samhitha302005/FoodMoods
    cd Food-Mood
    ```
 
@@ -38,7 +38,7 @@ Follow these steps to set up the project locally:
    Create a `.env` file in the root of the project with the following content:
 
    ```env
-   VITE_BACKEND_URL="https://food-mood-backend-q7gb.onrender.com/api"
+   VITE_BACKEND_URL="https://foodmoodsbackend.onrender.com/api"
    ```
 
 4. **Run the development server:**
@@ -81,11 +81,11 @@ Follow these steps to set up the project locally:
 
 This project requires the following environment variable:
 
-* `VITE_BACKEND_URL`: The URL to your backend API (e.g., `https://food-mood-backend-q7gb.onrender.com/api`).
+* `VITE_BACKEND_URL`: The URL to your backend API (e.g., `https://foodmoodsbackend.onrender.com/api`).
 
 ### **Deployment**
 
-The application is deployed on [Netlify](https://foodmoods.netlify.app/), and it fetches data from the deployed backend API.
+The application is deployed on [Netlify](https://relaxed-dodol-7e84da.netlify.app), and it fetches data from the deployed backend API.
 
 ### **Contributing**
 
